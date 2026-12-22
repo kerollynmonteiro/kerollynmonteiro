@@ -93,4 +93,6 @@ I enjoy learning new technologies and turning ideas into code.
 
 <sub>Learning, building and evolving, one line of code at a time.</sub>
 
+dist/github-snake.gif?color_snake=%23e2b355&color_dots=%2308110b,%231d3320,%23566b35,%238a9a45,%23e2b355&color_background=%2308110b
+
 </div>
