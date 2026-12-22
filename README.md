@@ -1,185 +1,144 @@
 <div align="center">
 
-<img width="100%" src="./3. IMG/atsuko-jackson.jpg" alt="Atsuko Jackson" />
+<img width="100%" src="./assets/capa.jpg" alt="Atsuko Jackson" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=15" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,45:49305E,80:56634D,100:21132F&height=10" alt="" />
 
-# ✦ Kerollyn Monteiro ✦
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&fontColor=C5A35D&height=120&section=header&text=Kerollyn%20Monteiro&fontSize=46&fontAlignY=55&desc=Computer%20Science%20Student&descSize=19&descAlignY=85" alt="Kerollyn Monteiro | Computer Science Student" />
 
-### Computer Science Student
-
-**Backend Development • Data Science • IT Support**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C5A35D&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Future+Backend+Developer;Exploring+Data+Science;Always+learning+new+things" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1200&color=9BAA82&center=true&vCenter=true&width=480&lines=IT+Support;Exploring+Backend+Development;Exploring+Data+Science" alt="IT Support | Backend Development | Data Science" />
 
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-56634D?style=for-the-badge&logo=linkedin&logoColor=E8D5A4)](https://www.linkedin.com/in/kerollynmonteiro/)
-![Profile Views](https://komarev.com/ghpvc/?username=kerollynmonteiro&color=49305E&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=kerollynmonteiro&color=49305E&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:49305E,50:56634D,100:89916C&height=12" />
+<br>
 
-## ✦ About me
+## 01 / About me
 
 <table>
 <tr>
 <td width="65%" valign="middle">
 
-### ◈ Who am I?
+I'm a Computer Science student with hands-on experience in IT support.
 
-I'm Kerollyn, a Computer Science student with experience in IT support.
+I enjoy figuring out why things break, troubleshooting hardware and understanding how systems work.
 
-I enjoy understanding how systems work, troubleshooting hardware and solving problems through technology.
-
-Currently, I'm building my knowledge in backend development, databases and data science.
+I'm building my programming skills with a focus on **backend development and data science**.
 
 </td>
+<td width="35%" align="center" valign="middle">
 
-<td width="35%" align="center">
+<img width="100%" src="./assets/macaco-pensando.jpg" alt="Thinking monkey" />
 
-<img width="100%" src="./3. IMG/macaco-pensando.jpg" alt="Thinking monkey" />
-
-<sub>Processing information...</sub>
+<sub>Me reading the error message.</sub>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:56634D,50:49305E,100:21132F&height=6" alt="" />
 
-`🇧🇷 Brazil` • `🎓 Computer Science` • `💻 IT Support`
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:89916C,50:56634D,100:21132F&height=15" />
-
-## ◈ Technologies & tools
+## 02 / My toolkit
 
 <div align="center">
 
-### ⌘ Programming languages
+**PROGRAMMING**
 
-![C](https://img.shields.io/badge/C-49305E?style=for-the-badge&logo=c&logoColor=E8D5A4)
-![Python](https://img.shields.io/badge/Python-56634D?style=for-the-badge&logo=python&logoColor=E8D5A4)
-![JavaScript](https://img.shields.io/badge/JavaScript-49305E?style=for-the-badge&logo=javascript&logoColor=E8D5A4)
+<img src="https://skillicons.dev/icons?i=c,python,js&theme=dark" alt="C, Python, JavaScript" />
 
-### ◇ Web development
+**WEB & DATABASES**
 
-![HTML5](https://img.shields.io/badge/HTML5-56634D?style=for-the-badge&logo=html5&logoColor=E8D5A4)
-![CSS3](https://img.shields.io/badge/CSS3-49305E?style=for-the-badge&logo=css3&logoColor=E8D5A4)
+<img src="https://skillicons.dev/icons?i=html,css,postgres&theme=dark" alt="HTML, CSS, PostgreSQL" />
 
-### ◈ Database
+**TOOLS**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-56634D?style=for-the-badge&logo=postgresql&logoColor=E8D5A4)
-![SQL](https://img.shields.io/badge/SQL-49305E?style=for-the-badge&logo=databricks&logoColor=E8D5A4)
-
-### ⚙ Tools
-
-![Git](https://img.shields.io/badge/Git-49305E?style=for-the-badge&logo=git&logoColor=E8D5A4)
-![GitHub](https://img.shields.io/badge/GitHub-56634D?style=for-the-badge&logo=github&logoColor=E8D5A4)
-![Linux](https://img.shields.io/badge/Linux-49305E?style=for-the-badge&logo=linux&logoColor=E8D5A4)
+<img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub, Linux" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=15" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=6" alt="" />
 
-## ✧ Currently learning
+## 03 / Currently exploring
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⌘ Backend Development
+### Backend development
 
-- Programming logic
-- Algorithms
-- Backend fundamentals
+- Programming logic and algorithms
 - APIs
-- Databases
+- Relational databases
+- SQL
 
 </td>
-
 <td width="50%" valign="top">
 
-### ◈ Data Science
+### Data science
 
 - Python
-- SQL
 - Data analysis
-- Database modeling
-- Machine learning fundamentals
+- Data modeling
+- Working with structured data
 
 </td>
 </tr>
 </table>
 
-## 🎓 Education
+## 04 / Education
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 **Computer Science**
 
-Bachelor's degree
-
-`In progress`
+Bachelor's degree  
+In progress
 
 </td>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 **Business Administration**
 
-Technical degree
-
-`Completed`
+Technical degree  
+Completed
 
 </td>
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:56634D,50:89916C,100:49305E&height=15" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:56634D,50:49305E,100:21132F&height=6" alt="" />
 
-## ⌘ Projects
-
-Academic and personal projects documenting my journey in programming, problem-solving and technology.
+## 05 / GitHub activity
 
 <div align="center">
 
-![Projects](https://img.shields.io/badge/Academic_Projects-49305E?style=for-the-badge&logo=github&logoColor=E8D5A4)
-![Learning](https://img.shields.io/badge/Always_Learning-56634D?style=for-the-badge&logo=bookstack&logoColor=E8D5A4)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kerollynmonteiro&show_icons=true&hide_border=true&bg_color=21132F&title_color=C5A35D&icon_color=9BAA82&text_color=E8D5A4" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kerollynmonteiro&layout=compact&hide_border=true&bg_color=21132F&title_color=C5A35D&text_color=E8D5A4" alt="Most used languages" />
+
+<br><br>
+
+<img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/snake.svg" alt="Animated contribution snake" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=15" />
-
-## ▣ GitHub statistics
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=6" alt="" />
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kerollynmonteiro&show_icons=true&hide_border=true&bg_color=21132F&title_color=E8D5A4&icon_color=89916C&text_color=E8D5A4" alt="GitHub statistics" />
+<img width="220" src="./assets/macaco-meme.jpg" alt="Monkey meme" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kerollynmonteiro&layout=compact&hide_border=true&bg_color=21132F&title_color=E8D5A4&text_color=E8D5A4" alt="Most used languages" />
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:49305E,50:56634D,100:21132F&height=15" />
-
-<div align="center">
-
-<img width="220" src="./3. IMG/macaco-meme.jpg" alt="Coding monkey meme" />
-
-### When the code finally works.
+**The code works. Nobody move.**
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_with_me-56634D?style=for-the-badge&logo=linkedin&logoColor=E8D5A4)](https://www.linkedin.com/in/kerollynmonteiro/)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-56634D?style=for-the-badge&logo=linkedin&logoColor=E8D5A4)](https://www.linkedin.com/in/kerollynmonteiro/)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=12" />
-
-**✦ BUILD · LEARN · EVOLVE ✦**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21132F,50:49305E,100:56634D&height=100&section=footer" alt="" />
 
 </div>
