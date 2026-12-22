@@ -40,8 +40,7 @@ I enjoy learning new technologies and turning ideas into code.
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img width="170" src="macaco-pensando.jpg" alt="Macaco pensando" />
-
+<img width="230" src="macaco-pensando.jpg" alt="Macaco pensando" />
 </td>
 </tr>
 </table>
