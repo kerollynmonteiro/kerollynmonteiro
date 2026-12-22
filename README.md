@@ -72,15 +72,18 @@ I enjoy learning new technologies and turning ideas into code.
 
 ---
 
+
 ## GitHub Contributions
 
 <div align="center">
 
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kerollynmonteiro&bg_color=08110b&color=f2ecd8&line=e2b355&point=8a9a45&area=true&area_color=1d3320&hide_border=true&custom_title=Contribution%20Activity&radius=12" alt="GitHub Activity Graph" />
+
+<br><br>
+
 <img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/snake.svg" alt="Snake animation" />
 
 </div>
-
----
 
 <div align="center">
 
