@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="/.1797882800628_image.png" alt="Capa do perfil" />
+<img width="100%" src="aot-capa.jpg" alt="Capa do perfil" />
 
 # Kerollyn Monteiro
 
@@ -9,15 +9,17 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=E2B355&center=true&vCenter=true&width=550&lines=Exploring+Backend+Development;Interested+in+Data+Science;Building+my+path+in+Technology" alt="Typing SVG" />
 
+<br>
+
 <a href="https://www.linkedin.com/in/kerollynmonteiro/">
-  <img src="https://img.shields.io/badge/LinkedIn-8A9A45?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-8A9A45?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 </div>
 
 ---
 
-##  About Me
+## About Me
 
 <table>
 <tr>
@@ -32,7 +34,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 </td>
 <td width="35%" align="center" valign="center">
 
-<img width="180" src=" ./macaco-pensando.jpg" alt="Macaco pensando" />
+<img width="180" src="macaco-pensando.jpg" alt="Macaco pensando" />
 
 </td>
 </tr>
@@ -40,7 +42,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 ---
 
-##  Technologies & Tools
+## Technologies & Tools
 
 <div align="center">
 
@@ -48,9 +50,9 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 </div>
 
----./kerollynmonteiro./macaco-meme.jpg
+---
 
-##  Areas of Interest
+## Areas of Interest
 
 <div align="center">
 
@@ -61,7 +63,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 ---
 
-##  GitHub Contributions
+## GitHub Contributions
 
 <div align="center">
 
@@ -71,9 +73,9 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 ---
 
-<div align="center"> 
+<div align="center">
 
-<img width="180" src="./kerollynmonteiro/macaco-meme.jpg" alt="Macaco meme" />
+<img width="180" src="macaco-meme.jpg" alt="Macaco meme" />
 
 ### Thanks for visiting my profile!
 
