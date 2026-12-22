@@ -48,7 +48,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 </div>
 
----
+---./kerollynmonteiro./macaco-meme.jpg
 
 ##  Areas of Interest
 
@@ -73,7 +73,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 <div align="center"> 
 
-<img width="180" src="./kerollynmonteiro./macaco-meme.jpg" alt="Macaco meme" />
+<img width="180" src="./kerollynmonteiro/macaco-meme.jpg" alt="Macaco meme" />
 
 ### Thanks for visiting my profile!
 
