@@ -1,3 +1,4 @@
+
 name: 🐍 Contribution Snake
 
 on:
@@ -17,11 +18,12 @@ jobs:
 
     steps:
       - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk@v3
         with:
           github_user_name: kerollynmonteiro
           outputs: |
-            dist/snake.svg?color_snake=C5A35D&color_dots[0]=21132F&color_dots[1]=49305E&color_dots[2]=56634D&color_dots[3]=89916C&color_dots[4]=E8D5A4
+            dist/snake.svg?color_snake=%23C5A35D&color_dots=%2321132F,%2349305E,%2356634D,%2389916C,%23E8D5A4
+            dist/github-snake.gif?color_snake=%23C5A35D&color_dots=%2321132F,%2349305E,%2356634D,%2389916C,%23E8D5A4&color_background=%2308110b
 
       - name: Publish Animation
         uses: peaceiris/actions-gh-pages@v4
