@@ -1,144 +1,82 @@
+
 <div align="center">
 
-<img width="100%" src="./assets/capa.jpg" alt="Atsuko Jackson" />
+<img width="100%" src="assets/capa.jpg" alt="Capa do perfil" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,45:49305E,80:56634D,100:21132F&height=10" alt="" />
+# Kerollyn Monteiro
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&fontColor=C5A35D&height=120&section=header&text=Kerollyn%20Monteiro&fontSize=46&fontAlignY=55&desc=Computer%20Science%20Student&descSize=19&descAlignY=85" alt="Kerollyn Monteiro | Computer Science Student" />
+**Computer Science Student**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1200&color=9BAA82&center=true&vCenter=true&width=480&lines=IT+Support;Exploring+Backend+Development;Exploring+Data+Science" alt="IT Support | Backend Development | Data Science" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=E2B355&center=true&vCenter=true&width=550&lines=Exploring+Backend+Development;Interested+in+Data+Science;Building+my+path+in+Technology" alt="Typing SVG" />
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-56634D?style=for-the-badge&logo=linkedin&logoColor=E8D5A4)](https://www.linkedin.com/in/kerollynmonteiro/)
-![Profile views](https://komarev.com/ghpvc/?username=kerollynmonteiro&color=49305E&style=for-the-badge&label=PROFILE+VIEWS)
+<a href="https://www.linkedin.com/in/kerollynmonteiro/">
+  <img src="https://img.shields.io/badge/LinkedIn-8A9A45?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
 </div>
 
-<br>
+---
 
-## 01 / About me
+##  About Me
 
 <table>
 <tr>
-<td width="65%" valign="middle">
+<td width="65%" valign="center">
 
-I'm a Computer Science student with hands-on experience in IT support.
+I'm a Computer Science student interested in understanding how technology works and how it can be used to solve real-world problems.
 
-I enjoy figuring out why things break, troubleshooting hardware and understanding how systems work.
+Currently exploring **Backend Development** and **Data Science**, while building my foundations in programming and software development.
 
-I'm building my programming skills with a focus on **backend development and data science**.
+I enjoy learning, experimenting, and turning ideas into practical projects.
 
 </td>
-<td width="35%" align="center" valign="middle">
+<td width="35%" align="center" valign="center">
 
-<img width="100%" src="./assets/macaco-pensando.jpg" alt="Thinking monkey" />
-
-<sub>Me reading the error message.</sub>
+<img width="180" src="assets/macaco-pensando.jpg" alt="Macaco pensando" />
 
 </td>
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:56634D,50:49305E,100:21132F&height=6" alt="" />
+---
 
-## 02 / My toolkit
+##  Technologies & Tools
 
 <div align="center">
 
-**PROGRAMMING**
-
-<img src="https://skillicons.dev/icons?i=c,python,js&theme=dark" alt="C, Python, JavaScript" />
-
-**WEB & DATABASES**
-
-<img src="https://skillicons.dev/icons?i=html,css,postgres&theme=dark" alt="HTML, CSS, PostgreSQL" />
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub, Linux" />
+<img src="https://skillicons.dev/icons?i=c,html,css,js,postgres,git,github&theme=dark" alt="Technologies" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=6" alt="" />
+---
 
-## 03 / Currently exploring
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Backend development
-
-- Programming logic and algorithms
-- APIs
-- Relational databases
-- SQL
-
-</td>
-<td width="50%" valign="top">
-
-### Data science
-
-- Python
-- Data analysis
-- Data modeling
-- Working with structured data
-
-</td>
-</tr>
-</table>
-
-## 04 / Education
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Computer Science**
-
-Bachelor's degree  
-In progress
-
-</td>
-<td width="50%" valign="top">
-
-**Business Administration**
-
-Technical degree  
-Completed
-
-</td>
-</tr>
-</table>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:56634D,50:49305E,100:21132F&height=6" alt="" />
-
-## 05 / GitHub activity
+##  Areas of Interest
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kerollynmonteiro&show_icons=true&hide_border=true&bg_color=21132F&title_color=C5A35D&icon_color=9BAA82&text_color=E8D5A4" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kerollynmonteiro&layout=compact&hide_border=true&bg_color=21132F&title_color=C5A35D&text_color=E8D5A4" alt="Most used languages" />
-
-<br><br>
-
-<img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/snake.svg" alt="Animated contribution snake" />
+<img src="https://img.shields.io/badge/Backend%20Development-2B1240?style=for-the-badge&logo=serverfault&logoColor=E2B355" />
+<img src="https://img.shields.io/badge/Data%20Science-1D3320?style=for-the-badge&logo=databricks&logoColor=E2B355" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21132F,50:49305E,100:56634D&height=6" alt="" />
+---
+
+##  GitHub Contributions
 
 <div align="center">
 
-<img width="220" src="./assets/macaco-meme.jpg" alt="Monkey meme" />
+<img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/snake.svg" alt="Snake animation" />
 
-**The code works. Nobody move.**
+</div>
 
-<br>
+---
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-56634D?style=for-the-badge&logo=linkedin&logoColor=E8D5A4)](https://www.linkedin.com/in/kerollynmonteiro/)
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21132F,50:49305E,100:56634D&height=100&section=footer" alt="" />
+<img width="180" src="assets/macaco-meme.jpg" alt="Macaco meme" />
+
+### Thanks for visiting my profile!
+
+<sub>Learning, building and evolving, one line of code at a time.</sub>
 
 </div>
