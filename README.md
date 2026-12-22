@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="capa.img" alt="Capa do perfil" />
+<img width="90%" src="capa.img" alt="Capa do perfil" />
 
 # Kerollyn Monteiro
 
