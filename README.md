@@ -1,29 +1,9 @@
 
-<div align="center">
-
-<img width="100%" src="capa.img" alt="Capa do perfil" />
-
-# Kerollyn Monteiro
-
-**Computer Science Student**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=E2B355&center=true&vCenter=true&width=550&lines=Exploring+Backend+Development;Interested+in+Data+Science;Building+my+path+in+Technology" alt="Typing SVG" />
-
-<br>
-
-<a href="https://www.linkedin.com/in/kerollynmonteiro/">
-<img src="https://img.shields.io/badge/LINKEDIN-8A9A45?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-</div>
-
----
-
 ## About Me
 
 <table>
 <tr>
-<td width="65%" valign="middle">
+<td width="60%" valign="middle">
 
 <p>
 I'm a Computer Science student interested in technology, programming, and solving real-world problems.
@@ -38,53 +18,10 @@ I enjoy learning new technologies and turning ideas into code.
 </p>
 
 </td>
-<td width="35%" align="center" valign="middle">
+<td width="40%" align="center" valign="middle">
 
-<img width="230" src="macaco-pensando.jpg" alt="Macaco pensando" />
+<img width="300" src="macaco-pensando.jpg" alt="Macaco pensando" />
+
 </td>
 </tr>
 </table>
-
----
-
-## Technologies & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,html,css,js,postgres,git,github&theme=dark" alt="Technologies" />
-
-</div>
-
----
-
-## Areas of Interest
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Backend%20Development-2B1240?style=for-the-badge&logo=serverfault&logoColor=E2B355" alt="Backend Development" />
-
-<img src="https://img.shields.io/badge/Data%20Science-1D3320?style=for-the-badge&logo=databricks&logoColor=E2B355" alt="Data Science" />
-
-</div>
-
----
-
-## GitHub Contributions
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/snake.svg" alt="Snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-<img width="170" src="macaco-meme.jpg" alt="Macaco meme" />
-
-### Thanks for visiting my profile!
-
-<sub>Learning, building and evolving, one line of code at a time.</sub>
-
-</div>
