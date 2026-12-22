@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img width="70%" src="capa.img" alt="Capa do perfil" />
+<img width="65%" src="aot-capa.jpg" alt="Capa do perfil" />
 
 # Kerollyn Monteiro
 
 **Computer Science Student**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=E2B355&center=true&vCenter=true&width=550&lines=Exploring+Backend+Development;Interested+in+Data+Science;Building+my+path+in+Technology" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=E2B355&center=true&vCenter=true&width=550&lines=Exploring+Backend+Development;Interested+in+Data+Science;Building+my+path+in+Technology" alt="Typing animation" />
 
 <br>
 
@@ -18,7 +18,6 @@
 </div>
 
 ---
-
 
 ## About Me
 
@@ -47,7 +46,6 @@ I enjoy learning new technologies and turning ideas into code.
 </tr>
 </table>
 
-
 ---
 
 ## Technologies & Tools
@@ -72,19 +70,21 @@ I enjoy learning new technologies and turning ideas into code.
 
 ---
 
-
 ## GitHub Contributions
 
-<img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/github-snake.gif" alt="GitHub Snake Animation" />
 <div align="center">
 
-username=kerollynmonteiro&bg_color=08110b&color=f2ecd8&line=e2b355&point=8a9a45&area=true&area_color=1d3320&hide_border=true&custom_title=Contribution%20Activity&radius=12" alt="GitHub Activity Graph" />
+<a href="https://github.com/kerollynmonteiro">
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kerollynmonteiro&bg_color=08110b&color=f2ecd8&title_color=e2b355&line=e2b355&point=8a9a45&area=true&area_color=1d3320&hide_border=true&custom_title=Contribution%20Activity&radius=12&height=280" alt="Gráfico de atividades do GitHub" />
+</a>
 
 <br><br>
 
-<img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/snake.svg" alt="Snake animation" />
+<img width="100%" src="https://raw.githubusercontent.com/kerollynmonteiro/kerollynmonteiro/output/github-snake.gif" alt="Animação das contribuições" />
 
 </div>
+
+---
 
 <div align="center">
 
