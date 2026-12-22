@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="assets/capa.jpg" alt="Capa do perfil" />
+<img width="100%" src=" ./capa.jpg" alt="Capa do perfil" />
 
 # Kerollyn Monteiro
 
@@ -32,7 +32,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 </td>
 <td width="35%" align="center" valign="center">
 
-<img width="180" src="assets/macaco-pensando.jpg" alt="Macaco pensando" />
+<img width="180" src=" ./macaco-pensando.jpg" alt="Macaco pensando" />
 
 </td>
 </tr>
@@ -73,7 +73,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 <div align="center">
 
-<img width="180" src="assets/macaco-meme.jpg" alt="Macaco meme" />
+<img width="180" src=" ./macaco-meme.jpg" alt="Macaco meme" />
 
 ### Thanks for visiting my profile!
 
