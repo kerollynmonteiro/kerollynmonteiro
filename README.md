@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="aot-capa.jpg" alt="Capa do perfil" />
+<img width="100%" src="capa.img" alt="Capa do perfil" />
 
 # Kerollyn Monteiro
 
@@ -12,7 +12,7 @@
 <br>
 
 <a href="https://www.linkedin.com/in/kerollynmonteiro/">
-  <img src="https://img.shields.io/badge/LINKEDIN-8A9A45?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LINKEDIN-8A9A45?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 </div>
@@ -23,18 +23,24 @@
 
 <table>
 <tr>
-<td width="65%" valign="center">
+<td width="65%" valign="middle">
 
-I'm a Computer Science student interested in understanding how technology works and how it can be used to solve real-world problems.
+<p>
+I'm a Computer Science student interested in technology, programming, and solving real-world problems.
+</p>
 
-Currently exploring **Backend Development** and **Data Science**, while building my foundations in programming and software development.
+<p>
+Currently exploring <strong>Backend Development</strong> and <strong>Data Science</strong>, while developing my skills through academic studies and practical projects.
+</p>
 
-I enjoy learning, experimenting, and turning ideas into practical projects.
+<p>
+I enjoy learning new technologies and turning ideas into code.
+</p>
 
 </td>
-<td width="35%" align="center" valign="center">
+<td width="35%" align="center" valign="middle">
 
-<img width="180" src="macaco-pensando.jpg" alt="Macaco pensando" />
+<img width="170" src="macaco-pensando.jpg" alt="Macaco pensando" />
 
 </td>
 </tr>
@@ -56,8 +62,9 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Backend%20Development-2B1240?style=for-the-badge&logo=serverfault&logoColor=E2B355" />
-<img src="https://img.shields.io/badge/Data%20Science-1D3320?style=for-the-badge&logo=databricks&logoColor=E2B355" />
+<img src="https://img.shields.io/badge/Backend%20Development-2B1240?style=for-the-badge&logo=serverfault&logoColor=E2B355" alt="Backend Development" />
+
+<img src="https://img.shields.io/badge/Data%20Science-1D3320?style=for-the-badge&logo=databricks&logoColor=E2B355" alt="Data Science" />
 
 </div>
 
@@ -75,7 +82,7 @@ I enjoy learning, experimenting, and turning ideas into practical projects.
 
 <div align="center">
 
-<img width="180" src="macaco-meme.jpg" alt="Macaco meme" />
+<img width="170" src="macaco-meme.jpg" alt="Macaco meme" />
 
 ### Thanks for visiting my profile!
 
